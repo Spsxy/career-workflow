@@ -1,0 +1,4 @@
+interface:
+  display_name: "Career Workflow"
+  short_description: "Evidence-based job search and application review"
+  default_prompt: "Use $career-workflow to onboard me, prepare a scored job queue, and track application drafts for my review."

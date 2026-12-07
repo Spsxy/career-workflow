@@ -1,0 +1,31 @@
+# Private workspaces and applicant material must never be committed.
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.pdf
+*.docx
+Career Facts.md
+tracker.csv
+tracker.json
+Morning Queue.md
+Resumes/
+Documents/
+private/
+History/
+browser-cache/
+node_modules/
+.validation-deps/
+.venv/
+__pycache__/
+*.py[cod]
+verification/
+releases/
+.agents/
+.claude/
+.codex/
+.DS_Store
+Thumbs.db
