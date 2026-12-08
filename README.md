@@ -1,8 +1,8 @@
 # Career Workflow
 
-A shareable skill for Codex and Claude: onboard a job seeker, research current openings, score matches against confirmed facts, maintain a local CRM and prepare application packets for human review.
+A shareable job-search skill for Codex and Claude that turns your career documents and preferences into an organized, evidence-based application workflow. It guides onboarding, researches current openings, scores matches against confirmed experience, tracks opportunities and prepares tailored resumes, cover letters and application answers.
 
-This is a portable skill and local helper, not the earlier desktop application or a replacement LLM service. No personal resumes, career facts, credentials, browser profiles or job records are included. Everyone supplies their own documents and preferences. They choose their workspace name, colors and document storage.
+Use it to build a review queue, understand why each role fits and prepare approved applications with the browser tools available in your assistant. A private local dashboard keeps job details, scores, contacts, documents and application status together. You choose your preferences, workspace appearance and document storage; only confirmed career facts support your applications, and final submission stays in your hands.
 
 ## Install
 
